@@ -1,0 +1,80 @@
+.app-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+  background-color: #222;
+  color: #fff;
+  font-family: 'Poppins', sans-serif;
+  padding: 2rem;
+}
+
+h1 {
+  margin-bottom: 1.5rem;
+  font-size: 2rem;
+}
+
+.generation-selector {
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.generation-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: center;
+}
+
+.generation-buttons button {
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background-color: #444;
+  color: #fff;
+  transition: 0.2s;
+}
+
+.generation-buttons button:hover {
+  background-color: #555;
+}
+
+.generation-buttons button.selected {
+  background-color: #ffcc00;
+  color: #000;
+  font-weight: bold;
+}
+
+.generate-button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 2rem;
+  font-size: 1rem;
+  transition: 0.2s;
+}
+
+.generate-button:hover {
+  background-color: #0056b3;
+}
+
+.pokemon-display {
+  text-align: center;
+}
+
+.pokemon-display h2 {
+  margin-bottom: 1rem;
+  text-transform: capitalize;
+}
+
+.pokemon-display img {
+  width: 300px;
+  height: auto;
+  image-rendering: crisp-edges;
+  filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.6));
+}
